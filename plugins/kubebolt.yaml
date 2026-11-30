@@ -1,7 +1,7 @@
 # This is the TEMPLATE for the krew plugin manifest.
 #
 # Placeholders are replaced by the release workflow:
-#   2.7.4          - Tag without v prefix (e.g., 1.2.3)
+#   2.8.0          - Tag without v prefix (e.g., 1.2.3)
 #   __SHA_*_TGZ__        - SHA256 of each tar.gz archive
 #
 # Users install with:
@@ -16,7 +16,7 @@ kind: Plugin
 metadata:
   name: kubebolt
 spec:
-  version: v2.7.4
+  version: v2.8.0
   homepage: https://github.com/clm-cloud-solutions/kubebolt
   shortDescription: "Kubernetes operations platform in your browser"
   description: |
@@ -41,34 +41,34 @@ spec:
         matchLabels:
           os: darwin
           arch: arm64
-      uri: https://github.com/clm-cloud-solutions/kubebolt/releases/download/v2.7.4/kubebolt-darwin-arm64.tar.gz
-      sha256: af4675f6ffb6a56d3aa3d953b3469e754b1d3452a13917d66c2366b1f77b45fc
+      uri: https://github.com/clm-cloud-solutions/kubebolt/releases/download/v2.8.0/kubebolt-darwin-arm64.tar.gz
+      sha256: 1ac3e03225422b07662d0099f9c012379bfdedb524f579a2d4c2718e4d2d3350
       bin: kubectl-kubebolt
     - selector:
         matchLabels:
           os: darwin
           arch: amd64
-      uri: https://github.com/clm-cloud-solutions/kubebolt/releases/download/v2.7.4/kubebolt-darwin-amd64.tar.gz
-      sha256: 06668747e72c623f4886def91f1a2c1d69c47bd54766b4a3cd531cdebb70679a
+      uri: https://github.com/clm-cloud-solutions/kubebolt/releases/download/v2.8.0/kubebolt-darwin-amd64.tar.gz
+      sha256: 106ad7ed795eb4422f01442c8147da536262322e4ca4f46890a06af7d8eb41b3
       bin: kubectl-kubebolt
     - selector:
         matchLabels:
           os: linux
           arch: arm64
-      uri: https://github.com/clm-cloud-solutions/kubebolt/releases/download/v2.7.4/kubebolt-linux-arm64.tar.gz
-      sha256: 55aaa9fba796bbcabe2ab5242839cdfea7032d8ae2079f15cb4a230fddcde4c8
+      uri: https://github.com/clm-cloud-solutions/kubebolt/releases/download/v2.8.0/kubebolt-linux-arm64.tar.gz
+      sha256: aec287c5dc26d5ae22340c5536012707883feac8f600483154894d80d7dbe84d
       bin: kubectl-kubebolt
     - selector:
         matchLabels:
           os: linux
           arch: amd64
-      uri: https://github.com/clm-cloud-solutions/kubebolt/releases/download/v2.7.4/kubebolt-linux-amd64.tar.gz
-      sha256: a20ace4e4c1edd37e25f1d216554ab0121d5c70e4231ff2a97c61ea79bc9c93a
+      uri: https://github.com/clm-cloud-solutions/kubebolt/releases/download/v2.8.0/kubebolt-linux-amd64.tar.gz
+      sha256: 9c6aba8c44de9421b84dcd9446ab80d61598eca1632c62481b4883e1e74592c8
       bin: kubectl-kubebolt
     - selector:
         matchLabels:
           os: windows
           arch: amd64
-      uri: https://github.com/clm-cloud-solutions/kubebolt/releases/download/v2.7.4/kubebolt-windows-amd64.zip
-      sha256: 4201910cf9dd922be59019e6fb0342447d087ca8f670dbd26a49cf5d74c4f643
+      uri: https://github.com/clm-cloud-solutions/kubebolt/releases/download/v2.8.0/kubebolt-windows-amd64.zip
+      sha256: 677a5b8c47565484e16ccaf07712c0c1888989bff91ca73306851f57c470bac0
       bin: kubectl-kubebolt.exe
